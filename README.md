@@ -22,6 +22,12 @@ Exploits here:
 - `curl`, `python3`, and `pyftpdlib` (`pip install pyftpdlib`) — the scripts host
   their own FTP server to deliver the payload.
 
+## 0. Can you run setTemplate????
+Do a normal login and just change action_doLogin to action_setTemplate
+POST /Security/login/default/LoginForm
+If the response contains the following its probably patched :)
+Action "setTemplate" not allowed on form (Class: "SilverStripe\Security\MemberAuthenticator\MemberLoginForm")
+
 ## 1. Start a vulnerable target
 
 ```bash
