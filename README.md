@@ -1,7 +1,6 @@
 # SS-2026-008 — Exploit Run-Guide
 
 How to stand up a vulnerable SilverStripe target and run the exploits in this repo.
-For the story of *what the bug is*, read [`BLOG.md`](./BLOG.md).
 
 > ⚠️ **Vulnerable by design. Authorized testing / research only.** These labs run
 > deliberately exploitable software (one gives remote code execution). Run them
@@ -132,8 +131,7 @@ credentials.
 
 Patched by the November 2026 release: **framework ≥ 6.3.10** and
 **template-engine ≥ 1.0.3**. The `<%t %>` RCE specifically was closed earlier, in
-template-engine **1.0.1** (June 2026). See [`BLOG.md`](./BLOG.md) for the affected
-versions, dates, and detection notes.
+template-engine **1.0.1** (June 2026).
 
 ## License
 
